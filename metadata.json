@@ -1,0 +1,6 @@
+{
+  "name": "ProService Marketplace",
+  "description": "Premium on-demand service marketplace and merchant portal for booking verified home services, repair, cleaning, beauty, and consulting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
